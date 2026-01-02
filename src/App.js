@@ -1,19 +1,6 @@
 import React, { useState } from "react";
 import "./index.css";
 
-/*
-Node structure:
-{
-  id: string,
-  type: 'start' | 'action' | 'branch' | 'end',
-  label: string,
-  children: {
-    default?: string[],
-    true?: string[],
-    false?: string[]
-  }
-}
-*/
 
 function createNode(type, label) {
   const id = Math.random().toString(36).substr(2, 9);
@@ -35,7 +22,6 @@ function createNode(type, label) {
   };
 }
 
-/* ---------------- NODE UI ---------------- */
 
 function Node({ node, onAdd, onDelete, onEdit }) {
   return (
@@ -64,7 +50,6 @@ function Node({ node, onAdd, onDelete, onEdit }) {
   );
 }
 
-/* ---------------- BRANCH UI ---------------- */
 
 function Branch({ node, onAdd, renderNode }) {
   return (
@@ -98,7 +83,6 @@ function Branch({ node, onAdd, renderNode }) {
   );
 }
 
-/* ---------------- MAIN APP ---------------- */
 
 export default function App() {
   const startNode = {
