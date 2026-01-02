@@ -1,13 +1,75 @@
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f4;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.app {
+  padding: 20px;
+}
+
+.canvas {
+  margin-top: 20px;
+}
+
+.node-wrapper {
+  margin-left: 20px;
+}
+
+.node {
+  width: 260px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #444;
+  margin-bottom: 10px;
+  background: white;
+}
+
+.node-start {
+  background: #d4f7d4;
+}
+
+.node-action {
+  background: #dcecff;
+}
+
+.node-branch {
+  background: #fff1c1;
+}
+
+.node-end {
+  background: #ffd6d6;
+}
+
+.node input {
+  width: 100%;
+  padding: 5px;
+  margin-bottom: 8px;
+  box-sizing: border-box;
+}
+
+.actions button,
+.branch-actions button {
+  margin-right: 5px;
+  margin-top: 5px;
+  cursor: pointer;
+}
+
+.delete {
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+}
+
+.branch-container {
+  display: flex;
+  gap: 20px;
+  margin-left: 30px;
+}
+
+.branch {
+  border-left: 2px dashed #999;
+  padding-left: 10px;
+  min-width: 260px;
 }
